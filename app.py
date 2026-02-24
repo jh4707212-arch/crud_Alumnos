@@ -1,12 +1,11 @@
-def actualizar_estudiante():
-    print("\n--- EDITAR ESTUDIANTE ---")
+def eliminar_estudiante():
+    print("\n--- ELIMINAR ESTUDIANTE ---")
     for i, est in enumerate(estudiantes, 1):
         print(f"{i}. {est}")
     
-    indice = int(input("Número a editar: ")) - 1
+    indice = int(input("Número a eliminar: ")) - 1
     if 0 <= indice < len(estudiantes):
-        nuevo_nombre = input("Nuevo nombre: ")
-        estudiantes[indice] = nuevo_nombre
-        print("✅ Actualizado correctamente.")
+        eliminado = estudiantes.pop(indice)
+        print(f"✅ Estudiante '{eliminado}' eliminado correctamente.")
     else:
         print("❌ Opción inválida.")
