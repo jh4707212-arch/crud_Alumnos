@@ -1,5 +1,4 @@
-estudiantes = ["Juan Jose", "Maria Garcia"]
-
-def mostrar_menu():
-    print("\n1. Ver lista (Read)\n2. Agregar (Create)\n3. Editar (Update)\n4. Eliminar (Delete)\n5. Salir")
-
+def mostrar_estudiantes():
+    print("\n--- LISTA DE ESTUDIANTES ---")
+    for i, estudiante in enumerate(estudiantes, 1):
+        print(f"{i}. {estudiante}")
